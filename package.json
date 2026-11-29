@@ -1,0 +1,33 @@
+{
+  "name": "merton-1972-analytic-frontier",
+  "version": "1.0.0",
+  "description": "Merton (1972) analytic derivation of the efficient frontier: the four scalars, the closed-form weights and frontier, checked against Markowitz's critical line algorithm by an independent road.",
+  "license": "MIT",
+  "author": "Berk Günberk",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "example:frontier": "tsx examples/frontier.ts",
+    "example:compare": "tsx examples/compare.ts",
+    "example:constraint": "tsx examples/constraint.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "22.20.0",
+    "eslint": "9.39.5",
+    "fast-check": "4.9.0",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.65.0",
+    "vitest": "4.1.10"
+  }
+}
